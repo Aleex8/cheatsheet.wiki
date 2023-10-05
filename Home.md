@@ -3,6 +3,24 @@ Les commandes utiles à garder en mémoire :
 
 Ip route : affiche la table de routage
 
+pwd : donne le chemin absolu du répertoire dans lequel on se trouve
+
+cd : fait passer au répertoire auquel on essaye d'y accéder
+
+cp : copie un ou des fichier(s) dans un répertoire
+
+rm : supprime un ou des fichier(s)/répertoire(s)
+
+mv : déplace des fichiers et des réportoires dans le système de fichiers
+
+mkdir : créer un répertoire dans le shell
+
+man : affiche la page manuel de n'importe quelle autre commande
+
+cat : permet de créer, d'afficher et de concaténer des fichiers directement depuis le terminal
+
+ls : répertorie les fichiers et les répertoire dans le système de fichiers et affiche des informations détaillées sur eux
+
 ping : envoie un ping (un paquet avec une attente de réponse) vers un höte
 
 traceroute : montre la séquence des passerelles par lesquelles les paquets passent pour atteindre leur destination
@@ -19,7 +37,7 @@ nslookup : est un programme permettant d'interroger les serveurs de noms de doma
 
 /etc/resolv.conf : est un fichier texte qui stocke les adresses des serveurs DNS du système
 
-/etc/services : 
+/etc/services : liste les services
 
 /etc/sysconfig : est uyn répertoire et un emplacement où se trouvent les scripts et les fichiers de configuration (contient la plupart des informations de configuration de réseaux sauf les configurations VPN, mobiles haut débit et PPPoE)
 
