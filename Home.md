@@ -13,26 +13,26 @@ ipconfig : affiche plusieurs inforamtions utiles sur l'höte source mais est ess
 
 nslookup : est un programme permettant d'interroger les serveurs de noms de domaines et de résoudre les adresses IP
 
-/etc/hosts : 
+/etc/hosts : est un fichier système de Linux qui permet de créer des correspondances entre des noms d'hötes, domaine internet et leurs adresses IP
 
 /etc/host.conf : fichier contenant des informations spécifiques pour la configuration de la bibliothèque de résolution de noms. Peut être utilisé avec les mots-clés order, trim, multi, nospoof, spoof, reorder
 
-resolv.conf : est un fichier texte qui stocke les adresses des serveurs DNS du système
+/etc/resolv.conf : est un fichier texte qui stocke les adresses des serveurs DNS du système
 
-services : 
+/etc/services : 
 
-sysconfig : 
+/etc/sysconfig : est uyn répertoire et un emplacement où se trouvent les scripts et les fichiers de configuration (contient la plupart des informations de configuration de réseaux sauf les configurations VPN, mobiles haut débit et PPPoE)
 
-useradd : 
+/etc/default/useradd : représente l'identifiant (le login) du nouveau compte d'utilisateur à créer
 
-passwd : 
+/etc/passwd : est un fichier qui contient toutes les informations relatives aux utilisateurs (login, mlots de passe,...)
 
-shadow : 
+/etc/shadow : est un fichier utilisé pour augmenter le niveau de sécurité des mots de passe. Le fichier contient une version hashée des mots de passe et seuls des utilisateurs très privilégiés peuvent y avoir accès
 
-group : 
+/etc/group : est un fichier de configuration Linux qui stocke les données des groupes utilisateurs. Il possède une structure spécifique. Vous pouvez le modifier directement pour ajouter, retirer un utilisateur d'un groupe, créer un nouveau groupe ou passer par des commandes Linux.
 
-fstab : 
+/etc/fstab : est un fichier qui liste les partitions qui seront montrées automatiquemt au démarrage ou à la connexion du périphérique, avec toujours les mêmes options. Il est composé de plusieurs lignes décrivant chacune les conditions de montage de chaque partition/système de ficher.
 
-rsyslog.conf : 
+/etc/rsyslog.conf : est un fichier de configuration principal où on peut y spécifier des directives globales, des modules, et des règles consistant en une partie "filter" (filtrer) et une partie "action". On peut également ajouter des commentaires sous la forme d'un texte suivant un caractère dièse (#).
 
 sudoers : 
