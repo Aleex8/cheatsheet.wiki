@@ -35,4 +35,4 @@ nslookup : est un programme permettant d'interroger les serveurs de noms de doma
 
 /etc/rsyslog.conf : est un fichier de configuration principal où on peut y spécifier des directives globales, des modules, et des règles consistant en une partie "filter" (filtrer) et une partie "action". On peut également ajouter des commentaires sous la forme d'un texte suivant un caractère dièse (#).
 
-sudoers : 
+/etc/sudoers : est un ficchier dans lequel est consigné la gestion des droits accordés aux utilisateurs.
